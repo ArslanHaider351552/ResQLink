@@ -17,3 +17,10 @@ captures
 !*.xcworkspace/contents.xcworkspacedata
 **/xcshareddata/WorkspaceSettings.xcsettings
 node_modules/
+# Release signing keys & credentials
+*.jks
+*.keystore
+keystore.properties
+
+# Firebase configuration (uncomment if keeping repo public without live project keys)
+# **/google-services.json

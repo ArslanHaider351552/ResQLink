@@ -5,17 +5,20 @@
 # For more details, see
 #   http://developer.android.com/guide/developing/tools/proguard.html
 
-# If your project uses WebView with JS, uncomment the following
-# and specify the fully qualified class name to the JavaScript interface
-# class:
-#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
-#   public *;
-#}
+-keepattributes Signature,RuntimeVisibleAnnotations,AnnotationDefault,SourceFile,LineNumberTable
+-keep class kotlin.Metadata { *; }
 
-# Uncomment this to preserve the line number information for
-# debugging stack traces.
-#-keepattributes SourceFile,LineNumberTable
+-keepclassmembers class * extends java.lang.Enum {
+    public static **[] values();
+    public static ** valueOf(java.lang.String);
+}
 
-# If you keep the line number information, uncomment this to
-# hide the original source file name.
-#-renamesourcefileattribute SourceFile
+-keep class com.arslan.resqlink.AppTheme { *; }
+-keep class com.arslan.resqlink.UserRole { *; }
+-keep class com.arslan.resqlink.UserProfile { *; }
+-keep class com.arslan.resqlink.EmergencyContact { *; }
+-keep class com.arslan.resqlink.IncidentStatus { *; }
+-keep class com.arslan.resqlink.IncidentReport { *; }
+-keep class com.arslan.resqlink.OnboardingGuideCard { *; }
+
+-renamesourcefileattribute SourceFile

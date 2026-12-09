@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "664865569350",
+    "project_id": "resqlink-a9227",
+    "storage_bucket": "resqlink-a9227.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664865569350:android:d44f03cbc60104439ce847",
+        "android_client_info": {
+          "package_name": "com.arslan.resqlink"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "664865569350-k4ldasicr0u0b03utpo7tq5k40e4n7bs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.arslan.resqlink",
+            "certificate_hash": "2471e632519111b6901b1f17dd7455bcf99bb3e2"
+          }
+        },
+        {
+          "client_id": "664865569350-27h4plcele13ijvolmuo5lonq7kn58vs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8gHsbOTGu6pJZD9B6CZg9wKCjCYbm9AE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "664865569350-27h4plcele13ijvolmuo5lonq7kn58vs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

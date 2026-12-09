@@ -11,8 +11,10 @@
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 
+    <!-- Microphone Permission for Whisper Keyword Detection -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
     <!-- Emergency Dispatch & System Permissions -->
-    <uses-permission android:name="android.permission.SEND_SMS" tools:ignore="SMSRequirements" />
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
@@ -20,7 +22,7 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <application
-        android:allowBackup="true"
+        android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
@@ -55,6 +57,12 @@
                 android:name="android.accessibilityservice"
                 android:resource="@xml/stealth_key_config" />
         </service>
+
+        <service
+            android:name=".SnatchingTrackingService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="location" />
 
     </application>
 
